@@ -343,9 +343,9 @@ def build_section_mark() -> str:
 # ---------------------------------------------------------------------------
 
 TECH_ORDER = [
-    ["go", "cpp", "python", "lua", "bash"],
-    ["linux", "nixos", "docker", "redis", "mysql"],
-    ["neovim", "kitty", "niri", "git", "pytorch"],
+    ["go", "gin", "gorm", "mysql", "redis", "docker", "make"],
+    ["cpp", "mcpp", "python", "pytorch", "lua", "bash", "git"],
+    ["linux", "nixos", "niri", "wayland", "noctalia", "kitty", "neovim"],
 ]
 
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="28" viewBox="0 0 64 28" role="img" aria-label="MAKE">
+<title>MAKE</title>
+<rect x=".5" y=".5" width="63" height="27" rx="5" fill="#5C6B73" stroke="#FFFFFF" stroke-opacity=".18"/>
+<g transform="translate(10 7)">
+<path d="M2.5 11.5 L8.8 5.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+<path d="M7.6 2.4 L11.6 6.4 L9.4 8.6 L5.4 4.6 Z" fill="#FFFFFF"/>
+</g>
+<text x="31" y="19" fill="#FFFFFF" font-family="Lato, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing=".7">MAKE</text>
+</svg>

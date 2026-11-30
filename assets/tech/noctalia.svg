@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="28" viewBox="0 0 96 28" role="img" aria-label="NOCTALIA">
+<title>NOCTALIA</title>
+<rect x=".5" y=".5" width="95" height="27" rx="5" fill="#6C5CE7" stroke="#FFFFFF" stroke-opacity=".18"/>
+<g transform="translate(10 7)">
+<path d="M9.2 2.2a5.2 5.2 0 1 0 2.6 8.9 4.3 4.3 0 1 1-2.6-8.9Z" fill="#FFFFFF"/>
+<path d="M11.2 2.2 L11.8 3.9 L13.5 4.5 L11.8 5.1 L11.2 6.8 L10.6 5.1 L8.9 4.5 L10.6 3.9 Z" fill="#FFFFFF"/>
+</g>
+<text x="31" y="19" fill="#FFFFFF" font-family="Lato, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing=".7">NOCTALIA</text>
+</svg>

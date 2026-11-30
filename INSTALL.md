@@ -15,7 +15,7 @@
 │   │   ├── hero-light.svg      # 亮色头图（内嵌 hero-light.jpg）
 │   │   ├── hero-dark.svg       # 暗色头图（内嵌 hero-dark.jpg）
 │   │   ├── section-mark.svg    # 章节标记（呼吸光条）
-│   │   ├── toolchain.svg       # 15 个技术栈徽章合并面板
+│   │   ├── toolchain.svg       # 21 个技术栈徽章合并面板（3 行 × 7）
 │   │   └── footer-wave.svg     # 页脚音波（绘制动画）
 │   ├── images/
 │   │   ├── hero-light.jpg      # 亮色头图源文件（1400×788）
@@ -26,7 +26,7 @@
 │   │   ├── metrics-light.svg   # 亮色动画统计卡，由 Action 自动更新
 │   │   ├── metrics-dark.svg    # 暗色动画统计卡，由 Action 自动更新
 │   │   └── metrics.json        # 最近一次抓取的数据，便于排查
-│   └── tech/                   # 15 个技术栈徽章源文件（会被 toolchain.svg 内联）
+│   └── tech/                   # 21 个技术栈徽章源文件（会被 toolchain.svg 内联）
 ├── scripts/
 │   ├── build_profile_assets.py # 重新生成头图/字标/技术栈/贴纸/页脚 SVG
 │   └── update_metrics.py       # 只用 Python 标准库，生成动画统计卡
