@@ -1,13 +1,13 @@
 {
   "login": "Shinonome-Ryoko14",
-  "generated_at": "2026-12-05T10:53:42Z",
+  "generated_at": "2026-12-06T10:33:06Z",
   "stats": {
     "contributions": 147,
     "public_repos": 16,
     "languages": 12,
     "top_language": "Python",
     "followers": 4,
-    "streak": 7,
+    "streak": 0,
     "best_streak": 7
   },
   "latest_repo": {
@@ -65,34 +65,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1547,6 +1519,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0
     }
   ]
