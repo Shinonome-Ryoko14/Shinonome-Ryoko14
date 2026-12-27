@@ -1,47 +1,55 @@
 {
   "login": "Shinonome-Ryoko14",
-  "generated_at": "2026-12-26T08:47:36Z",
+  "generated_at": "2026-12-27T08:59:03Z",
   "stats": {
-    "contributions": 165,
-    "public_repos": 17,
-    "languages": 13,
-    "top_language": "Go",
+    "contributions": 187,
+    "public_repos": 18,
+    "languages": 14,
+    "top_language": "TypeScript",
     "followers": 5,
-    "streak": 1,
+    "streak": 2,
     "best_streak": 7
   },
   "latest_repo": {
-    "name": "amadeus-gate",
-    "pushed_at": "2026-12-26T05:08:13Z"
+    "name": "mahoro-pet",
+    "pushed_at": "2026-12-27T08:42:18Z"
   },
   "languages": [
     {
-      "name": "Go",
-      "bytes": 184271
+      "name": "TypeScript",
+      "bytes": 271216
     },
     {
       "name": "Python",
-      "bytes": 167566
+      "bytes": 250514
+    },
+    {
+      "name": "Go",
+      "bytes": 184271
     },
     {
       "name": "Nix",
       "bytes": 85747
     },
     {
+      "name": "CSS",
+      "bytes": 49504
+    },
+    {
+      "name": "GLSL",
+      "bytes": 48641
+    },
+    {
       "name": "Shell",
       "bytes": 45027
     },
     {
+      "name": "JavaScript",
+      "bytes": 43079
+    },
+    {
       "name": "C++",
       "bytes": 42809
-    },
-    {
-      "name": "CSS",
-      "bytes": 30289
-    },
-    {
-      "name": "GLSL",
-      "bytes": 30193
     },
     {
       "name": "Lua",
@@ -56,47 +64,15 @@
       "bytes": 2639
     },
     {
-      "name": "JavaScript",
-      "bytes": 1420
-    },
-    {
       "name": "C",
       "bytes": 906
     },
     {
-      "name": "TypeScript",
-      "bytes": 214
+      "name": "HTML",
+      "bytes": 656
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1315,11 +1291,11 @@
     },
     {
       "date": "2026-10-28",
-      "count": 7
+      "count": 23
     },
     {
       "date": "2026-10-29",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-10-30",
@@ -1375,7 +1351,7 @@
     },
     {
       "date": "2026-11-12",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-13",
@@ -1551,7 +1527,11 @@
     },
     {
       "date": "2026-12-26",
-      "count": 3
+      "count": 5
+    },
+    {
+      "date": "2026-12-27",
+      "count": 2
     }
   ]
 }
