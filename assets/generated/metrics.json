@@ -1,14 +1,14 @@
 {
   "login": "Shinonome-Ryoko14",
-  "generated_at": "2026-12-27T08:59:03Z",
+  "generated_at": "2026-12-28T09:57:36Z",
   "stats": {
-    "contributions": 187,
+    "contributions": 299,
     "public_repos": 18,
     "languages": 14,
     "top_language": "TypeScript",
     "followers": 5,
-    "streak": 2,
-    "best_streak": 7
+    "streak": 3,
+    "best_streak": 11
   },
   "latest_repo": {
     "name": "mahoro-pet",
@@ -17,7 +17,7 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 271216
+      "bytes": 289054
     },
     {
       "name": "Python",
@@ -32,8 +32,12 @@
       "bytes": 85747
     },
     {
+      "name": "JavaScript",
+      "bytes": 71502
+    },
+    {
       "name": "CSS",
-      "bytes": 49504
+      "bytes": 49641
     },
     {
       "name": "GLSL",
@@ -42,10 +46,6 @@
     {
       "name": "Shell",
       "bytes": 45027
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 43079
     },
     {
       "name": "C++",
@@ -983,11 +983,11 @@
     },
     {
       "date": "2026-08-12",
-      "count": 1
+      "count": 5
     },
     {
       "date": "2026-08-13",
-      "count": 7
+      "count": 9
     },
     {
       "date": "2026-08-14",
@@ -1011,11 +1011,11 @@
     },
     {
       "date": "2026-08-19",
-      "count": 3
+      "count": 4
     },
     {
       "date": "2026-08-20",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-08-21",
@@ -1043,7 +1043,7 @@
     },
     {
       "date": "2026-08-27",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-08-28",
@@ -1075,7 +1075,7 @@
     },
     {
       "date": "2026-09-04",
-      "count": 3
+      "count": 4
     },
     {
       "date": "2026-09-05",
@@ -1303,7 +1303,7 @@
     },
     {
       "date": "2026-10-31",
-      "count": 5
+      "count": 12
     },
     {
       "date": "2026-11-01",
@@ -1435,11 +1435,11 @@
     },
     {
       "date": "2026-12-03",
-      "count": 6
+      "count": 9
     },
     {
       "date": "2026-12-04",
-      "count": 2
+      "count": 8
     },
     {
       "date": "2026-12-05",
@@ -1455,11 +1455,11 @@
     },
     {
       "date": "2026-12-08",
-      "count": 4
+      "count": 5
     },
     {
       "date": "2026-12-09",
-      "count": 2
+      "count": 4
     },
     {
       "date": "2026-12-10",
@@ -1475,47 +1475,47 @@
     },
     {
       "date": "2026-12-13",
-      "count": 1
+      "count": 3
     },
     {
       "date": "2026-12-14",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-15",
-      "count": 0
+      "count": 6
     },
     {
       "date": "2026-12-16",
-      "count": 0
+      "count": 11
     },
     {
       "date": "2026-12-17",
-      "count": 0
+      "count": 8
     },
     {
       "date": "2026-12-18",
-      "count": 0
+      "count": 10
     },
     {
       "date": "2026-12-19",
-      "count": 0
+      "count": 3
     },
     {
       "date": "2026-12-20",
-      "count": 0
+      "count": 16
     },
     {
       "date": "2026-12-21",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-22",
-      "count": 0
+      "count": 5
     },
     {
       "date": "2026-12-23",
-      "count": 0
+      "count": 11
     },
     {
       "date": "2026-12-24",
@@ -1523,7 +1523,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 0
+      "count": 7
     },
     {
       "date": "2026-12-26",
@@ -1532,6 +1532,10 @@
     {
       "date": "2026-12-27",
       "count": 2
+    },
+    {
+      "date": "2026-12-28",
+      "count": 0
     }
   ]
 }
